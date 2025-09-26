@@ -1,0 +1,8 @@
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\bin\Debug\TareaPablinTienda.exe.config
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\bin\Debug\TareaPablinTienda.exe
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\bin\Debug\TareaPablinTienda.pdb
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\obj\Debug\TareaPablinTienda.csproj.AssemblyReference.cache
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\obj\Debug\TareaPablinTienda.csproj.CoreCompileInputs.cache
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\obj\Debug\TareaPablinTienda.exe
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\obj\Debug\TareaPablinTienda.pdb
+C:\Users\LeoGP\Documents\Visual Studio 2022\TareaPablinTienda\obj\Debug\TareaPablinTienda.exe.config
